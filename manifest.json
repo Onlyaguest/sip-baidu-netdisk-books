@@ -5,8 +5,9 @@
   "name": "百度网盘书库",
   "icon": "sip:cloud-download",
   "tagline": "在 Sip 中直接浏览、搜索并下载百度网盘里的电子书与小说",
-  "description": "对接百度网盘开放平台官方接口（xpan），支持在 Sip 书库工作台按目录浏览、按书名搜索，并将网盘中的 txt / epub / mobi / azw3 / pdf / cbz 等电子书下载到书架。需在设置中填写你自己的百度网盘 Access Token，凭证仅保存在本机。",
-  "version": "1.0.0",
+  "description": "对接百度网盘开放平台官方接口（xpan），在 Sip 书库工作台按目录浏览、按书名搜索并下载网盘中的电子书（txt/epub/mobi/azw3/pdf/cbz）。【怎么拿 Access Token】① 打开配置教程：https://github.com/Onlyaguest/sip-baidu-netdisk-books#readme ；② 申请入口：https://pan.baidu.com/union/console/createapp ；③ 不会操作可直接把这句话发给你的 AI 助手：「请帮我从百度网盘开放平台（或本机已有的 baidu-netdisk-mcp / 百度网盘授权）获取一个带 netdisk 权限的 access_token，用于填入 Sip 的百度网盘书库插件」。凭证仅保存在本机。",
+  "homepage": "https://github.com/Onlyaguest/sip-baidu-netdisk-books#readme",
+  "version": "1.0.1",
   "author": "yuanzi",
   "license": "MIT",
   "category": "catalog",
@@ -33,7 +34,7 @@
     {
       "key": "accessToken",
       "label": "百度网盘 Access Token",
-      "description": "在百度网盘开放平台授权后获取的 access_token（仅保存在本机安全存储中）",
+      "description": "只保存在本机。不知道怎么拿？看教程 https://github.com/Onlyaguest/sip-baidu-netdisk-books#readme ，或把这句发给你的 AI 助手：「帮我获取一个带 netdisk 权限的百度网盘开放平台 access_token（可复用本机 baidu-netdisk-mcp 或引导我完成一次 OAuth 授权），让我填进 Sip 插件」。",
       "kind": "secret",
       "default": ""
     },
