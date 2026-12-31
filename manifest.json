@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "protocolVersion": "2.2",
+  "id": "baidu-netdisk-books",
+  "name": "百度网盘书库",
+  "icon": "sip:cloud-download",
+  "tagline": "在 Sip 中直接浏览、搜索并下载百度网盘里的电子书与小说",
+  "description": "对接百度网盘开放平台官方接口（xpan），支持在 Sip 书库工作台按目录浏览、按书名搜索，并将网盘中的 txt / epub / mobi / azw3 / pdf / cbz 等电子书下载到书架。需在设置中填写你自己的百度网盘 Access Token，凭证仅保存在本机。",
+  "version": "1.0.0",
+  "author": "yuanzi",
+  "license": "MIT",
+  "category": "catalog",
+  "runtime": "js-sandbox",
+  "entry": "main.js",
+  "capabilities": [
+    "catalog"
+  ],
+  "exportTargets": [],
+  "mobileCompatible": false,
+  "permissions": {
+    "domains": [
+      "pan.baidu.com",
+      "d.pcs.baidu.com"
+    ],
+    "localNetwork": false,
+    "fs": "none",
+    "secrets": [
+      "accessToken"
+    ],
+    "dataScopes": []
+  },
+  "settingsSchema": [
+    {
+      "key": "accessToken",
+      "label": "百度网盘 Access Token",
+      "description": "在百度网盘开放平台授权后获取的 access_token（仅保存在本机安全存储中）",
+      "kind": "secret",
+      "default": ""
+    },
+    {
+      "key": "rootDir",
+      "label": "起始目录",
+      "description": "浏览与搜索的网盘根目录，例如 / 或 /我的小说（留空默认为 /）",
+      "kind": "string",
+      "default": "/"
+    },
+    {
+      "key": "formats",
+      "label": "支持的电子书格式",
+      "description": "逗号分隔的扩展名列表，留空则使用默认常用电子书格式",
+      "kind": "string",
+      "default": "txt,epub,mobi,azw3,azw,fb2,pdf,cbz"
+    }
+  ]
+}
